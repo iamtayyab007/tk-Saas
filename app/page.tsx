@@ -45,3 +45,5 @@ const Home = async() => {
 }
 
 export default Home
+// Force Node.js runtime here as well.
+export const runtime = 'nodejs';

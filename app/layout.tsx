@@ -23,6 +23,9 @@ export const metadata: Metadata = {
   description: "Real-time AI Teaching Platform",
 };
 
+// Force Node.js runtime to avoid Edge runtime dev overlay localStorage issues.
+export const runtime = 'nodejs';
+
 export default function RootLayout({
   children,
 }: Readonly<{
